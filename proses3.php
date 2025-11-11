@@ -1,0 +1,12 @@
+<html>
+    <head>
+        <title>Contoh request POST</title>
+    </head>
+    <body>
+        <h1>Input dua bilangan</h1>
+        <?php
+        echo "<p> Anda telah memasukkan bilangan pertama = ".$bilangan1. "</p>";
+        echo "<p> Anda telah memasukkan bilangan pertama = ".$bilangan2. "</p>";
+        ?>
+    </body>
+</html>
